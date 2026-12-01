@@ -1,3 +1,15 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=FED-USA&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="FED-USA banner" />
+# FED-USA
+> FED-USA News - independent local reporting: scam alerts, public safety, and city hall watch, sourced from the neighborhood and verified before publish.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+</div>
+
+---
+
 ![MuseAiBot header](docs/header.png)
 
 <div align="center"><img src="assets/images/logo.webp" width="96" alt="FED-USA News eagle shield"><h1>FED-USA News</h1><p><strong>— News by FED-USA.</strong></p><p>Local news by FED-USA, tracked by Muse AI. Scam alerts, city hall watch, and follow-ups — sourced from the neighborhood, verified before publish, and tracked until there is an outcome.</p></div>
