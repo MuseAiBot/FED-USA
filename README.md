@@ -48,3 +48,8 @@ MIT.
 
 — News by FED-USA · Tracked by Muse AI  
 Free to read · Community funded · No paywall on scam alerts.
+
+
+## Screenshots
+
+![social-preview.png](social-preview.png)
