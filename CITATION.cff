@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use FED-USA, please cite it as below."
+type: software
+title: FED-USA
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED-USA News - independent local reporting: scam alerts, public safety, and city hall watch, sourced from the neighborhood and verified before publish."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/FED-USA"
+url: "https://museaibot.github.io/FED-USA/"
+license: MIT
+keywords:
+  - florida
+  - local-news
+  - news
+  - fed-usa
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
