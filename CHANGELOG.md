@@ -20,3 +20,8 @@ Following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic
 
 ## Versioning
 Breaking changes to the site structure bump the major version.
+
+## [0.1.0] - 2026-12-10 (Workflow 1 verification)
+
+### Added
+- Workflow 1 verified live: LICENSE, CONTRIBUTING, CITATION, SECURITY, FUNDING, templates, hero image and Pages all present.
