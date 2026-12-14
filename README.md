@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=FED-USA&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="FED-USA banner" />
+
 # FED-USA
 
 ![FED-USA](assets/hero.svg)
@@ -48,7 +48,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Sensitive tips belong in email, not publ
 ## License
 MIT.
 
-— News by FED-USA · Tracked by Muse AI  
+— News by FED-USA · Tracked by Muse AI
 Free to read · Community funded · No paywall on scam alerts.
 
 
