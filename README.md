@@ -2,7 +2,7 @@
 
 # FED-USA
 
-![FED-USA](assets/hero.svg)
+
 > FED-USA News - independent local reporting: scam alerts, public safety, and city hall watch, sourced from the neighborhood and verified before publish.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
